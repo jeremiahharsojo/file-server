@@ -190,7 +190,9 @@ version = "0.1.0"
 dependencies = [
  "axum",
  "clap",
+ "percent-encoding",
  "tokio",
+ "tower",
  "tower-http",
 ]
 
